@@ -14,6 +14,16 @@ containers, monitoring, networking and systematic troubleshooting.
 
 ---
 
+## 👀 Start here (2 minutes)
+
+If you only have a couple of minutes, these three show how I work:
+
+- 🚨 [Incident report](projects/service-monitoring-incident/incident-report.md): simulated Nginx outage, detection with Uptime Kuma, recovery and verification
+- 🔍 [VFIO troubleshooting write-up](https://github.com/gt0u-labs/security-learning-log/blob/main/writeups/proxmox-gpu-passthrough.md): diagnosing a GPU passthrough failure from `dmesg`, including the mistake that forced a rebuild
+- 🧰 [Support playbook](support-playbook): first-response runbook for outages, SSH, disk, memory and logs
+
+---
+
 ## 🧭 Lab Overview
 
 The lab consisted of two physical nodes managed remotely through SSH and the
@@ -353,11 +363,13 @@ observable symptoms before changing configuration.
 
 Building toward junior roles in:
 
-- Technical Support
+- Technical Support (multilingual: Italian / Spanish / English)
 - Infrastructure Support
 - NOC / Operations
 - Junior System Administration
 - Defensive Security / SOC
+
+Open to remote roles in the EU and to relocation to Ticino / Italy.
 
 Current areas of study include enterprise networking, Windows Server,
 Active Directory and defensive monitoring.
